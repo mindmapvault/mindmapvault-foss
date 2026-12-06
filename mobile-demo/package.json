@@ -10,22 +10,22 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@xyflow/react": "^12.11.2",
-    "dompurify": "^3.4.13",
-    "lucide-react": "^1.28.0",
+    "@xyflow/react": "^12.12.1",
+    "dompurify": "^3.5.1",
+    "lucide-react": "^1.88.0",
     "marked": "^17.0.6",
-    "react": "^19.2.8",
-    "react-dom": "^19.2.8",
-    "zustand": "^5.0.14"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zustand": "^5.1.0"
   },
   "devDependencies": {
-    "@types/react": "^19.2.18",
-    "@types/react-dom": "^19.2.4",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^5.2.0",
-    "autoprefixer": "^10.5.0",
-    "postcss": "^8.5.26",
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.34",
     "tailwindcss": "^3.4.19",
     "typescript": "^5.9.3",
-    "vite": "^6.4.3"
+    "vite": "^6.4.6"
   }
 }

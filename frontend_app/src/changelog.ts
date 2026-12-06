@@ -12,7 +12,7 @@
  * equal `CHANGELOG[0].version`.
  */
 
-export const APP_VERSION = '0.6.10';
+export const APP_VERSION = '0.6.11';
 
 /**
  * localStorage key recording the last version whose "What's New" the user saw.
@@ -36,6 +36,18 @@ export interface ChangelogEntry {
 }
 
 export const CHANGELOG: ChangelogEntry[] = [
+  {
+    version: '0.6.11',
+    date: '2026-12-06',
+    highlights: 'Security updates to the desktop app\'s libraries.',
+    items: [
+      {
+        kind: 'fix',
+        title: 'Security updates',
+        desc: 'The desktop app\'s libraries are updated, closing known vulnerabilities in them. Nothing changes in how the app works.',
+      },
+    ],
+  },
   {
     version: '0.6.10',
     date: '2026-11-22',

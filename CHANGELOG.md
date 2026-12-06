@@ -6,6 +6,16 @@ The format is based on Keep a Changelog and this project follows Semantic Versio
 
 ## [Unreleased]
 
+## [0.6.11] - 2026-12-06
+
+Security updates to the desktop app's libraries.
+
+### Security
+- **The desktop app's Rust dependencies are updated**, closing two RustSec advisories (`cookie` and `url`, among others pulled in by Tauri) and bringing `tokio` and the rest up to date.
+
+### Removed
+- An unused command that exported a vault as a `.mmv` file; nothing in the app called it. Maps are exported as `.mmvault` as before.
+
 ## [0.6.10] - 2026-11-22
 
 The Mac App Store version asks where to keep your vaults.

@@ -6,6 +6,13 @@ The format is based on Keep a Changelog and this project follows Semantic Versio
 
 ## [Unreleased]
 
+## [0.6.12] - 2026-12-06
+
+Security updates to the app's libraries.
+
+### Security
+- **The npm dependencies are updated** (`pnpm update`), closing all 47 `pnpm audit` findings, among them in `vite`, `react-router`, `dompurify`, `undici` and `browserslist`. The `@tauri-apps/*` packages stay on the minor versions of their Rust crates.
+
 ## [0.6.11] - 2026-12-06
 
 Security updates to the desktop app's libraries.
